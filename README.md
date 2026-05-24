@@ -1,50 +1,21 @@
-# Welcome to your Expo app 👋
+# 🏃‍♂️ Run Tracker (แอปพลิเคชันบันทึกการวิ่งเพื่อสุขภาพ)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+แอปพลิเคชันสำหรับคนรักสุขภาพที่ต้องการบันทึกสถิติและประวัติการวิ่งของตนเองในแต่ละวัน ใช้งานง่าย ดีไซน์สะอาดตา ช่วยให้คุณติดตามความก้าวหน้าและเก็บภาพความประทับใจในสถานที่วิ่งต่างๆ ได้อย่างครบถ้วน พัฒนาด้วย **React Native (Expo)**
 
-## Get started
+## ✨ ฟีเจอร์หลัก (Features)
+- 📝 **บันทึกข้อมูลการวิ่ง:** สามารถบันทึกชื่อสถานที่วิ่ง และระบุระยะทางที่วิ่งได้ (กิโลเมตร)
+- 🌅 **ระบุช่วงเวลา:** มีตัวเลือกให้ผู้ใช้ระบุช่วงเวลาที่ไปวิ่งได้ (เช้า / เย็น)
+- 📸 **ถ่ายภาพความประทับใจ:** รองรับการเชื่อมต่อกับกล้องมือถือ เพื่อถ่ายภาพสถานที่วิ่งและบันทึกเก็บไว้พร้อมกับข้อมูล
+- 🚀 **Splash Screen & Navigation:** มีหน้าจอเริ่มต้น (Splash Screen) ที่สวยงาม และระบบนำทางสลับหน้าจอที่ลื่นไหล
+- ☁️ **เชื่อมต่อฐานข้อมูล (Backend):** รองรับการบันทึกข้อมูลและรูปภาพขึ้นระบบฐานข้อมูล (เช่น Supabase) เพื่อเก็บประวัติการวิ่งไว้ดูย้อนหลัง
 
-1. Install dependencies
+## 📸 ภาพหน้าจอ (Screenshots)
 
-   ```bash
-   npm install
-   ```
+| หน้า Splash Screen | หน้าหลัก (Home) | หน้าเพิ่มรายการ (Add Entry) |
+| :---: | :---: | :---: |
+|<img width="200"  alt="6751_0" src="https://github.com/user-attachments/assets/3283b7b1-d8ea-4d2c-a0a1-e5a98a18b928" />|<img width="200" alt="6752_0" src="https://github.com/user-attachments/assets/bd6837e5-2be5-4447-812c-36ae2ff34d77" />|<img width="200"  alt="6753_0" src="https://github.com/user-attachments/assets/9581f579-3bab-4bb3-9b44-6469d70c11a6" />|
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
